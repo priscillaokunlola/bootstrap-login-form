@@ -1,0 +1,41 @@
+
+.login-page {
+  background: linear-gradient(135deg, #4e73df 0%, #6f42c1 100%);
+}
+
+.login-card {
+  border-radius: 1rem;
+}
+
+
+.login-icon {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: #eef2ff;
+  color: #4e73df;
+  font-size: 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+.form-control:focus {
+  border-color: #6f42c1;
+  box-shadow: 0 0 0 0.2rem rgba(111, 66, 193, 0.2);
+}
+
+
+.btn-primary {
+  background-color: #4e73df;
+  border-color: #4e73df;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.btn-primary:hover {
+  background-color: #3d5fc4;
+  border-color: #3d5fc4;
+  transform: translateY(-1px);
+  box-shadow: 0 6px 14px rgba(78, 115, 223, 0.35);
+}
